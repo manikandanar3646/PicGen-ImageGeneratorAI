@@ -1,4 +1,4 @@
-# 🎨 Imagify – AI Powered Image Generation Platform
+# 🎨 PicGen – AI Powered Image Generation Platform
 
 Imagify is a full-stack AI-powered web application that generates images from user text prompts using an external AI API.  
 
